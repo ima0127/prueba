@@ -36,7 +36,7 @@ function Info() {
             nuevas tecnologías, y continuar actualizando esta página de manera progresiva
             conforme avance en mi aprendizaje.
           </p>
-          <div className="skills">
+          <div id='habilidades' className="skills">
             <h3>Habilidades</h3>
             <div class="icon-skills">
               <i class="fab fa-html5"></i>

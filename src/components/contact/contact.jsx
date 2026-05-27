@@ -2,7 +2,7 @@ import './contact.css';
 
 function Contact() {
     return (
-        <section className='formContact'>
+        <section id='contacto' className='formContact'>
             <form
                 id="contac"
                 className="form"

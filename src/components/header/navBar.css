@@ -1,9 +1,7 @@
 body {
-    padding-top: 80px; /* misma altura del navbar */
+    padding-top: 80px;
 }
 
-
-/* NAVBAR EXTERNO */
 .navbar {
   position: fixed;
   top: 0;
@@ -13,59 +11,188 @@ body {
   background-color: #202020;
   color: white;
   z-index: 1000;
-
   display: flex;
-  justify-content: center; 
+  justify-content: center;
   align-items: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
 }
 
-/* CONTENEDOR INTERNO */
 .navbar-container {
   width: 100%;
-  max-width: 1200px;  
+  max-width: 1200px;
   padding: 0 2rem;
-
   display: flex;
   justify-content: space-between;
   align-items: center;
   box-sizing: border-box;
+  position: relative;
 }
 
-/* MENU */
-.navbar ul {
+.nav-menu {
   list-style: none;
   padding: 0;
   margin: 0;
   display: flex;
   align-items: center;
+  gap: 0;
 }
 
-.navbar li {
+.nav-menu li {
   margin-left: 1.5rem;
 }
 
-.navbar a {
+.nav-menu a {
   color: white;
   text-decoration: none;
+  transition: color 0.3s ease;
+  display: block;
 }
 
-.navbar .link:hover {
+.nav-menu .link:hover {
   text-decoration: underline;
   color: #c1bebe;
 }
 
-/* LOGO */
 .navbar .logo {
   display: flex;
   align-items: center;
+  flex-shrink: 0;
 }
 
 .navbar .logo h1 {
   font-size: 1.5rem;
   margin: 0;
   line-height: 1;
+  font-weight: 700;
 }
 
 .navbar .logo .ticket {
   color: #ff5733;
 }
+
+/* Hamburger Menu */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  gap: 5px;
+  z-index: 1002;
+}
+
+.hamburger-line {
+  width: 25px;
+  height: 3px;
+  background-color: white;
+  transition: all 0.3s ease;
+  display: block;
+  border-radius: 2px;
+}
+
+.hamburger.active .hamburger-line:nth-child(1) {
+  transform: rotate(45deg) translate(10px, 10px);
+}
+
+.hamburger.active .hamburger-line:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburger.active .hamburger-line:nth-child(3) {
+  transform: rotate(-45deg) translate(7px, -7px);
+}
+
+/* Responsive Tablet */
+@media (max-width: 768px) {
+  body {
+    padding-top: 70px;
+  }
+
+  .navbar {
+    height: 70px;
+  }
+
+  .navbar-container {
+    padding: 0 1rem;
+  }
+
+  .navbar .logo h1 {
+    font-size: 1.2rem;
+  }
+
+  .nav-menu li {
+    margin-left: 1rem;
+  }
+
+  .nav-menu a {
+    font-size: 0.9rem;
+  }
+}
+
+/* Responsive Mobile */
+@media (max-width: 480px) {
+  body {
+    padding-top: 60px;
+  }
+
+  .navbar {
+    height: 60px;
+  }
+
+  .navbar-container {
+    padding: 0 0.75rem;
+  }
+
+  .navbar .logo h1 {
+    font-size: 0.95rem;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .hamburger-line {
+    width: 22px;
+    height: 2.5px;
+  }
+
+  .nav-menu {
+    position: fixed;
+    top: 60px;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    background-color: #202020;
+    padding: 0;
+    gap: 0;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  }
+
+  .nav-menu.active {
+    max-height: 300px;
+  }
+
+  .nav-menu li {
+    margin-left: 0;
+    width: 100%;
+    padding: 1rem 1.5rem;
+    border-bottom: 1px solid #333;
+    margin: 0;
+  }
+
+  .nav-menu li:last-child {
+    border-bottom: none;
+  }
+
+  .nav-menu a {
+    font-size: 0.9rem;
+    display: block;
+  }
+}
+
+
+

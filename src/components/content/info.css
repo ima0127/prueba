@@ -3,56 +3,138 @@
     font-family: Arial, sans-serif;
     border: 1px solid #ddd;
     max-width: 850px;
-    }
+}
+
 .info__container {
     padding: 20px 20px;
-    }
-    .info__content {
+}
+
+.info__content {
     display: flex;
     flex-direction: column;
     align-items: center;
-    }
+}
+
 .blogimage {
-    width: 500px;
+    width: 100%;
+    max-width: 500px;
     margin: 20px;
     border-radius: 5px;
     justify-content: center;
-    }
-    .skills {
+}
+
+.skills {
     display: flex;
     flex-direction: column;
     justify-content: center;
     margin-top: 20px;
     align-items: center;
     flex-wrap: wrap;
+}
+
+.icon-skills {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.icon-skills i {
+    font-size: 6em;
+    text-align: center;
+    color: #a2a2a2;
+    transition: 300ms;
+}
+
+.fa-html5:hover {
+    color: #e34c26;
+    scale: 1.2;
+}
+
+.fa-css3-alt:hover {
+    color: #264de4;
+    scale: 1.2;
+}
+
+.fa-js-square:hover {
+    color: #f0db4f;
+    scale: 1.2;
+}
+
+.fa-git-alt:hover {
+    color: #f34f29;
+    scale: 1.2;
+}
+
+.fa-react:hover {
+    color: #61dbfb;
+    scale: 1.2;
+}
+
+.info__text {
+    text-align: center;
+    line-height: 1.6;
+}
+
+/* Responsive Tablet */
+@media (max-width: 768px) {
+    .info {
+        max-width: 100%;
+        margin: 0 1rem;
+    }
+
+    .info__container {
+        padding: 15px 15px;
+    }
+
+    .blogimage {
+        width: 100%;
+        max-width: 350px;
+        margin: 15px;
     }
 
     .icon-skills i {
-    margin: 30px 20px;
-    font-size: 6em;
-    text-align: center;
-    align-items: center;
-    justify-content: space-around;
-    color: #a2a2a2;
-    transition: 300ms;
+        font-size: 4em;
     }
-    .fa-html5:hover {
-    color: #e34c26;
-    scale: calc(1.2);
+
+    .info__text {
+        font-size: 0.95rem;
     }
-    .fa-css3-alt:hover {
-    color: #264de4;
-    scale: calc(1.2);
+}
+
+/* Responsive Mobile */
+@media (max-width: 480px) {
+    .info {
+        max-width: 100%;
+        margin: 0 0.75rem;
+        border: none;
     }
-    .fa-js-square:hover {
-    color: #f0db4f;
-    scale: calc(1.2);
+
+    .info__container {
+        padding: 10px 10px;
     }
-    .fa-git-alt:hover {
-    color: #f34f29;
-    scale: calc(1.2);
+
+    .blogimage {
+        width: 100%;
+        max-width: 280px;
+        margin: 10px auto;
     }
-    .fa-react:hover {
-    color: #61dbfb;
-    scale: calc(1.2);
+
+    .icon-skills {
+        gap: 10px;
     }
+
+    .icon-skills i {
+        font-size: 2.5em;
+    }
+
+    .skills h3 {
+        font-size: 1.2rem;
+    }
+
+    .info__text {
+        font-size: 0.85rem;
+        line-height: 1.5;
+    }
+}
+
