@@ -1,0 +1,26 @@
+.besideArticule{
+    max-width: 400px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    
+}
+.spaceArticule{
+    padding: 20px 20px;
+}
+.btnDemo{
+    background-color: #2563eb; /* azul moderno */
+    color: #ffffff;
+    margin: 0 5px;
+    
+}
+.btnDemo:hover{
+    background-color: #1d4ed8;
+}
+.btnRepo{
+    background-color: #0d1117;
+    color: #c9d1d9;
+    margin: 0 5px;
+}
+.btnRepo:hover {
+  background-color: #30363d;
+}

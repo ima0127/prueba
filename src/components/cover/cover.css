@@ -1,0 +1,56 @@
+.containerCover {
+    width: 100%;
+    height: calc(100vh - 80px);  
+    position: relative;
+
+    background-image: url("/images/coverImage.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+}
+
+
+
+/* CAPA GRIS */
+.cover-overlay {
+    position: absolute;    
+    inset: 0;               
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 1;
+}
+
+/* CONTENEDOR DEL TEXTO */
+.cover-container {
+    width: 100%;
+    max-width: 1200px;      
+    padding: 0 2rem;
+    margin: 0 auto;
+
+    position: relative;     
+    z-index: 2;
+}
+
+/* TEXTO */
+.infoCover {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+    color: #fff;
+}
+
+.infoCover h1 {
+    font-size: 3rem;
+    margin: 0;
+}
+.infoCover p {
+    font-size: 1.25rem;
+    margin: 0;
+}

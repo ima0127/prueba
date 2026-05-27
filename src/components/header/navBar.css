@@ -1,0 +1,71 @@
+body {
+    padding-top: 80px; /* misma altura del navbar */
+}
+
+
+/* NAVBAR EXTERNO */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 80px;
+  background-color: #202020;
+  color: white;
+  z-index: 1000;
+
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+}
+
+/* CONTENEDOR INTERNO */
+.navbar-container {
+  width: 100%;
+  max-width: 1200px;  
+  padding: 0 2rem;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+/* MENU */
+.navbar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  align-items: center;
+}
+
+.navbar li {
+  margin-left: 1.5rem;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar .link:hover {
+  text-decoration: underline;
+  color: #c1bebe;
+}
+
+/* LOGO */
+.navbar .logo {
+  display: flex;
+  align-items: center;
+}
+
+.navbar .logo h1 {
+  font-size: 1.5rem;
+  margin: 0;
+  line-height: 1;
+}
+
+.navbar .logo .ticket {
+  color: #ff5733;
+}

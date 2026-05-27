@@ -1,0 +1,58 @@
+.info {
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    border: 1px solid #ddd;
+    max-width: 850px;
+    }
+.info__container {
+    padding: 20px 20px;
+    }
+    .info__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    }
+.blogimage {
+    width: 500px;
+    margin: 20px;
+    border-radius: 5px;
+    justify-content: center;
+    }
+    .skills {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin-top: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+    }
+
+    .icon-skills i {
+    margin: 30px 20px;
+    font-size: 6em;
+    text-align: center;
+    align-items: center;
+    justify-content: space-around;
+    color: #a2a2a2;
+    transition: 300ms;
+    }
+    .fa-html5:hover {
+    color: #e34c26;
+    scale: calc(1.2);
+    }
+    .fa-css3-alt:hover {
+    color: #264de4;
+    scale: calc(1.2);
+    }
+    .fa-js-square:hover {
+    color: #f0db4f;
+    scale: calc(1.2);
+    }
+    .fa-git-alt:hover {
+    color: #f34f29;
+    scale: calc(1.2);
+    }
+    .fa-react:hover {
+    color: #61dbfb;
+    scale: calc(1.2);
+    }
