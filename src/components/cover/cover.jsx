@@ -5,7 +5,7 @@ function Cover() {
       <div className="cover-overlay"></div>
         <div className="cover-container">
             <div className="infoCover">
-            <h1>Hola Mundo</h1>
+            <h1><span className="typewriter">Hola Mundo</span></h1>
             <p>Ismael Peralta Solano</p>
             <p>Desarrollador Web</p>
         </div>

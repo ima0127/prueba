@@ -26,7 +26,7 @@ function Info() {
             como desarrollador.
           </p>
 
-          <img className='blogimage' src="/public/images/blogImage.jpg" alt="Pictures with a notebook" />
+          <img className='blogimage' src="/public/images/BlibliotecaUASD.png" alt="Pictures with a library" />
           <p className="info__text">
             Actualmente me encuentro aprendiendo JavaScript y profundizando en React para el
             desarrollo frontend. Aún estoy definiendo en qué área especializarme, ya sea frontend,
