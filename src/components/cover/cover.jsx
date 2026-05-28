@@ -1,4 +1,3 @@
-import { useState, useEffect } from 'react';
 import './cover.css';
 function Cover() {
   return (
